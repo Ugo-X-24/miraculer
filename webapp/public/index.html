@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14020f">
+<title>Symbols</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main class="class-console console-started console-symbols"><span class="console-name-bg" aria-hidden="true">Axel VdS</span><svg class="console-circuit" viewBox="0 0 1000 660" preserveAspectRatio="none" aria-hidden="true"><path d="M205 35 H920 L964 79 V622 H98 L48 583 V352"></path><path d="M48 480 L230 350 M226 622 H340 L365 586 H510"></path><path class="circuit-bright" d="M226 622 H340"></path><path class="circuit-run" pathLength="1" d="M205 35 H920 L964 79 V622 H98 L48 583 V352"></path><path class="circuit-run circuit-run-b" pathLength="1" d="M48 480 L230 350 M226 622 H340 L365 586 H510"></path><circle cx="205" cy="35" r="3"></circle><circle cx="230" cy="350" r="3"></circle><circle cx="510" cy="586" r="3"></circle></svg><div class="console-dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="console-orbit"><div class="orbit-arc" aria-hidden="true"></div><div class="orbit-ticks" aria-hidden="true"></div><div class="orbit-inner" aria-hidden="true"></div><button class="console-start" id="bHome" aria-label="People" title="People"><span class="empty-square console-square-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></button></div><nav class="console-rail"><button class="rail-button" id="bSym" title="Symbols" aria-label="Symbols"></button><button class="rail-button" id="bMsg" title="People" aria-label="People"></button></nav>
+<div class="console-rail-right"><button class="rail-button" id="bMe" title="My symbol" aria-label="My symbol"></button><button class="rail-button" id="bPlan" title="Plan" aria-label="Plan"></button><button class="rail-button" id="bBell" title="Notifications" aria-label="Notifications"></button><button class="rail-button" id="bSet" title="Settings" aria-label="Settings"></button><button class="rail-button" id="bFull" title="Fullscreen" aria-label="Fullscreen"></button></div>
+<div class="console-content"><section class="symbol-board-section"><header class="class-grid-header"><button id="bBack" aria-label="Back" title="Back"></button><h1 class="text-2xl font-bold">Symbols</h1></header><div class="who" id="who"></div><div class="yoyo-stage is-opening" id="stage"><div class="yoyo-scene"><div class="yoyo-closed" aria-hidden="true"><span class="yc-half yc-top"><i></i><i></i><i></i></span><span class="yc-half yc-bottom"><i></i><i></i></span></div><div class="yoyo-lid"><span class="yy-side"></span><span class="yy-face"><i></i><i></i><i></i><i></i><i></i></span></div><div class="yoyo-orbit" id="orbit"></div><div class="yoyo-base"><span class="yy-side"></span><span class="yy-face"><span class="yoyo-glitter"></span><span class="yoyo-core"></span></span></div></div><p class="yoyo-hint">Swipe to spin · tap a Miraculous</p></div></section></div>
+<span class="site-watermark">Axel VdS</span>
+<audio id="remote" autoplay></audio><div id="toast"></div>
+<section class="ov" id="callUI"><div class="big" id="cIcon"></div><h2 id="cName"></h2><p id="cLabel"></p><div class="acts" id="cIn" style="display:none"><button class="rnd no" id="decline">Decline</button><button class="rnd ok" id="accept">Accept</button></div><div class="acts" id="cOut" style="display:none"><button class="rnd no" id="hang">End</button></div></section>
+<section class="ov" id="people"><h2>People</h2><p id="pCount"></p><div id="pRows" style="width:100%"></div><p><button class="btn" id="pClose">Close</button></p></section>
+<section id="detail"><div class="top"><h2 id="dName"></h2><button class="btn" id="dBack">← Back</button></div><p><button class="btn" id="dEdit">✎ Edit page</button></p><div id="dBody"></div></section>
+<section class="ov" id="settings"><h2>Settings</h2><p>Signed in to Symbols</p><input id="sOld" type="password" placeholder="Current password" autocomplete="current-password"><input id="sNew" type="password" placeholder="New password" autocomplete="new-password"><p><button class="btn" id="sSave">Change password</button> <button class="btn" id="sLogout">Log out</button> <button class="btn" id="sClose">Close</button></p></section>
+<section id="login"><div class="lbox"><h1>Symbols</h1><div class="tabs"><button class="tab on" data-t="in">Log in</button><button class="tab" data-t="join">First time? Join</button></div>
+<input id="lUser" placeholder="Username (your animal)" autocapitalize="none" autocomplete="username"><input id="lCode" placeholder="Invite code from the admin" style="display:none" autocomplete="off" autocapitalize="characters"><input id="lPass" type="password" placeholder="Password" autocomplete="current-password"><button class="bigbtn" id="lGo">Log in</button><p id="lMsg"></p></div></section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
